@@ -20,17 +20,27 @@
 
 ---
 
+> [!TIP]
+> **❄ Winter-Update 1.8:** Bis Heiligabend trägt jedes Design ein Winterkleid mit Winterwald, Schneeflocke aus Glas und 3D-Weihnachtsbaum. Neu sind außerdem: Cookie-Banner werden automatisch abgelehnt, Videos schweben im eigenen Fenster, und die Suche öffnet sich direkt auf der Startseite. [Alle Neuerungen](https://github.com/Aerynbkl/airbrowser/releases/latest)
+
 ## Überblick
 
-AIRBROWSER ist ein Browser für Windows mit eigener Oberfläche in Glasoptik. Darunter arbeitet Chromium, also dieselbe Technik wie in Chrome und Edge: Websites laufen so, wie man es kennt. Werbe- und Trackerschutz, Passwortmanager, geteilte Ansicht, Musik-Steuerung und ein Spielmodus sind eingebaut, ohne Erweiterungen und ohne Konto.
+AIRBROWSER ist ein Browser für Windows mit eigener Oberfläche in Glasoptik. Darunter arbeitet Chromium, also dieselbe Technik wie in Chrome und Edge: Websites laufen so, wie man es kennt. Werbe- und Trackerschutz, automatisches Ablehnen von Cookie-Bannern, Passwortmanager, geteilte Ansicht, Musik-Steuerung, schwebender Player und ein Spielmodus sind eingebaut, ohne Erweiterungen und ohne Konto.
 
-<p align="center"><img src="bilder/start-rahmen.png" alt="Startseite von AIRBROWSER im Design Obsidian" width="92%"></p>
+<p align="center"><img src="bilder/start-rahmen.png" alt="Startseite von AIRBROWSER im Winterlook: Winterwald, Schneeflocke aus Glas und Weihnachtsbaum in der Seitenleiste" width="92%"></p>
+
+## Winterlook bis Heiligabend
+
+Vom 1. bis 24. Dezember zieht AIRBROWSER sein Winterkleid an: ein Winterwald mit Mond, Nordlicht und Schneefall, eine sich drehende Schneeflocke aus Glas auf der Startseite, Schnee auf der Seitenleiste und darunter ein animierter 3D-Weihnachtsbaum mit Lichterkette, Geschenken und Countdown. Das Standarddesign wird dafür tannengrün. Wer Lila, Gold oder ein anderes Design gewählt hat, bekommt denselben Winterlook in seinen Farben. Nach Heiligabend kehrt alles von selbst zurück.
+
+<p align="center"><img src="bilder/suche-rahmen.png" alt="Der Knopf auf der Startseite hat sich zur Suchleiste mit Vorschlägen geöffnet" width="92%"></p>
+<p align="center"><sub>Der Knopf „Suchen oder Adresse eingeben“ öffnet sich an seiner Stelle zur Suchleiste.</sub></p>
 
 ## Acht Designs
 
 Obsidian, Lila, Gold, Saphir, Smaragd, Rubin, Aurora und Rosé. Jedes Design hat einen eigenen bewegten Hintergrund und färbt die ganze Oberfläche. Transparenz, Akzent und Bewegung lassen sich fein einstellen.
 
-<p align="center"><img src="bilder/designs-collage.png" alt="Die Startseite in den Designs Obsidian, Gold, Saphir und Aurora" width="92%"></p>
+<p align="center"><img src="bilder/designs-collage.png" alt="Die Startseite im Winterlook in den Designs Obsidian, Gold, Saphir und Aurora" width="92%"></p>
 
 <details>
 <summary><b>Alle Designs in den Einstellungen</b></summary>
@@ -42,9 +52,11 @@ Obsidian, Lila, Gold, Saphir, Smaragd, Rubin, Aurora und Rosé. Jedes Design hat
 | | |
 |---|---|
 | 🛡️ **Schutz eingebaut** | Blockiert Tracker, Werbung, Pop-ups und Cookies von Drittanbietern. Die Filterlisten arbeiten auf deinem Gerät. Fällt eine Website aus, lässt sich der Schutz dort mit einem Klick ausschalten. |
+| 🍪 **Cookie-Banner ablehnen** | Einwilligungsdialoge der gängigen Anbieter schließt AIRBROWSER automatisch mit „Ablehnen“ bzw. nur notwendigen Cookies, nie mit „Alle akzeptieren“. Die Regeln liegen im Programm, es wird nichts abgefragt. Klappt nicht auf jeder Website; abschaltbar. |
 | 🔑 **Passwortmanager** | Jeder Eintrag einzeln mit AES-256-GCM verschlüsselt und an seine Website gebunden, auf Wunsch mit Hauptpasswort. Ausgefüllt wird erst nach deinem Klick. Import und Export als CSV. |
 | 🪟 **Geteilte Ansicht** | Zwei Websites nebeneinander in einem Fenster (Strg+Umschalt+D). |
 | 🎵 **Musik-Steuerung** | Titel, Cover, Abspielen, Pause und Weiter für Spotify, YouTube und andere Seiten direkt in der Leiste. |
+| 📺 **Schwebender Player** | Rechtsklick auf ein Video oder ein Klick in der Musik-Steuerung: Das Video schwebt in einem kleinen Fenster über anderen Programmen weiter, auch aus eingebetteten Videos. |
 | 🎧 **Widevine** | Geschützte Inhalte von Streamingdiensten über das Widevine-Modul von castlabs, mit VMP-Signatur. |
 | 🎮 **Spielmodus** | Erkennt Spiele im Vollbild, legt Hintergrund-Tabs schlafen und senkt die Priorität. Begrenzer für Arbeitsspeicher, Prozessor und Bandbreite. |
 | 🗂️ **Übersicht und Bereiche** | Tabs, Apps und angeheftete Seiten in der Seitenleiste; Bereiche frei anordnen. |
@@ -86,20 +98,22 @@ Alle Versionen und ihre Änderungen stehen unter **[Releases](https://github.com
 ## Datenschutz
 
 - Kein Konto, keine Telemetrie, keine Werbung.
-- Schutzfilter, Passwörter, Verlauf und Spielerkennung arbeiten lokal auf deinem PC.
+- Schutzfilter, Cookie-Banner-Regeln, Passwörter, Verlauf und Spielerkennung arbeiten lokal auf deinem PC.
 - Die Update-Suche fragt GitHub nach der neuesten Version. Dabei sieht GitHub wie bei jedem Download die IP-Adresse; weitere Daten sendet AIRBROWSER nicht.
 
 ## Bekannte Grenzen
 
 - **Erweiterungen:** Nur die Chrome-Schnittstellen, die Electron unterstützt. Keine Installation aus dem Chrome Web Store.
 - **Google-Anmeldung:** AIRBROWSER weist sich ehrlich mit eigenem Namen aus. Google entscheidet selbst, welche Browser es zulässt.
+- **Cookie-Banner:** Erkannt werden die verbreiteten Einwilligungsdialoge. Eigenbauten einzelner Websites bleiben manchmal stehen.
+- **Schwebender Player:** Manche Seiten sperren Bild im Bild für ihre Videos; über Spielen im exklusiven Vollbild liegt das Fenster nicht.
 - **Signatur:** Siehe Hinweis bei der Installation.
 - **Nur Windows:** Versionen für macOS und Linux gibt es nicht.
 
 <a id="technik"></a>
 ## Technik
 
-Chromium über Electron (castlabs-Ausgabe mit Widevine), Oberfläche in React. Updates über GitHub Releases.
+Chromium über Electron (castlabs-Ausgabe mit Widevine), Oberfläche in React, 3D-Grafik in WebGL2. Werbefilter mit dem Adblocker von Ghostery, Cookie-Banner mit Autoconsent von DuckDuckGo (beide MPL-2.0, unverändert eingebunden; Lizenztexte im Programmordner). Updates über GitHub Releases.
 
 ## Weitere Apps von Awenty
 
