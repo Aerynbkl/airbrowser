@@ -51,7 +51,7 @@ Obsidian, Lila, Gold, Saphir, Smaragd, Rubin, Aurora und Rosé. Jedes Design hat
 | 👤 **Profile und privat** | Getrennte Profile mit eigenen Cookies und Daten, private Fenster ohne Verlauf. |
 | 🔒 **AirPlus+** | Abgeschirmter Bereich ab 18: ohne Verlauf, verschlüsselt, von Bildschirmaufnahmen ausgenommen und auf Wunsch mit Passwort. |
 | ⚡ **Sparsam** | Animationen ruhen, wenn niemand hinsieht. Gemessen: ruhige Website 0,03 % CPU. |
-| 🔄 **Automatische Updates** | Neue Versionen erscheinen beim Start, ein Klick lädt und installiert sie. Deine Tabs bleiben erhalten. |
+| 🔄 **Automatische Updates** | Neue Versionen lädt AIRBROWSER still im Hintergrund und installiert sie beim Schließen. Kein Klick, kein Neuinstallieren. |
 
 ## Einblicke
 
@@ -79,7 +79,7 @@ Obsidian, Lila, Gold, Saphir, Smaragd, Rubin, Aurora und Rosé. Jedes Design hat
 
 ## Updates
 
-AIRBROWSER sucht beim Start und danach alle vier Stunden nach einer neuen Version auf dieser Seite. Ist eine da, erscheint das Fenster **„AIRBROWSER x.y ist da“** mit den Neuerungen. Ein Klick auf **Herunterladen** lädt das Update; AIRBROWSER prüft die Datei (SHA-512), installiert sie und startet neu, deine Tabs kommen zurück. Danach zeigt **„Was ist neu“**, was sich geändert hat.
+AIRBROWSER sucht beim Start und danach alle vier Stunden nach einer neuen Version auf dieser Seite. Ist eine da, lädt AIRBROWSER sie still im Hintergrund, prüft die Datei (SHA-512) und installiert sie, sobald du ihn schließt. Beim nächsten Öffnen läuft die neue Version und **„Was ist neu“** zeigt, was sich geändert hat. Wer nicht warten will, klickt oben auf **Update** und dann **Jetzt neu starten**, deine Tabs kommen zurück.
 
 Alle Versionen und ihre Änderungen stehen unter **[Releases](https://github.com/Aerynbkl/airbrowser/releases)**.
 
