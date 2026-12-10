@@ -62,7 +62,8 @@ Obsidian, Lila, Gold, Saphir, Smaragd, Rubin, Aurora und Rosé. Jedes Design hat
 | 🗂️ **Übersicht und Bereiche** | Tabs, Apps und angeheftete Seiten in der Seitenleiste; Bereiche frei anordnen. |
 | 👤 **Profile und privat** | Getrennte Profile mit eigenen Cookies und Daten, private Fenster ohne Verlauf. |
 | 🔒 **AirPlus+** | Abgeschirmter Bereich ab 18: ohne Verlauf, verschlüsselt, von Bildschirmaufnahmen ausgenommen und auf Wunsch mit Passwort. |
-| ⚡ **Sparsam** | Animationen ruhen, wenn niemand hinsieht. Gemessen: ruhige Website 0,03 % CPU. |
+| ⚡ **Flüssig auf schwachen PCs** | Erkennt schwache Hardware und spart dann selbst: deckende Flächen statt Glas-Unschärfe, 3D in halber Auflösung, ohne Grafikkarte als Standbild. Wahlweise immer „Schön“ oder immer „Flüssig“. Gemessen auf einem nachgestellten schwachen PC: Startseite von 3 auf über 60 Bilder pro Sekunde, Prozessorlast beim Surfen von 13,9 % auf 0,1 %. |
+| 🎯 **Zocken nebenbei** | Während eines Spiels laufen Tabs im Hintergrund im Windows-Effizienzmodus und geben beim Spielstart ungenutzten Arbeitsspeicher ab. Musik und sichtbare Videos laufen normal weiter. |
 | 🔄 **Automatische Updates** | Neue Versionen lädt AIRBROWSER still im Hintergrund und installiert sie beim Schließen. Kein Klick, kein Neuinstallieren. |
 
 ## Einblicke
